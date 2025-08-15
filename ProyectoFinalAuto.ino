@@ -16,7 +16,7 @@ float distance = 0;
 // Crear servidor web en puerto 80
 AsyncWebServer server(80);
 
-// HTML y JavaScript para la interfaz web (se mantiene igual)
+// HTML y JavaScript para la interfaz web 
 const char index_html[] PROGMEM = R"rawliteral(
 <!DOCTYPE HTML>
 <html>
